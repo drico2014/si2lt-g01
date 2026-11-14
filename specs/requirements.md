@@ -38,7 +38,7 @@ por qué no es un RF.
 |-----------|-------|-----------|---------------|
 | V1 | «no sabés en qué estado está nada» | Dato de contexto | Origina RF-01. |
 | V1 | «A veces pisamos filas… se perdió una denuncia entera» | Dato de contexto | Describe el problema de la planilla compartida; origina RF-01. |
-| V2 | «Los siniestros importantes los tenemos que escalar al gerente. Eso sí está claro.» | Dato de contexto | Confirma la regla de RF-04, pero no define el importe. |
+| V2 | «Los siniestros importantes los tenemos que escalar al gerente. Eso sí está claro.» | Dato de contexto | Confirma la regla de RF-04; el importe lo definió el Acta 3.ª §3.6 |
 | V3 | «en cualquier momento» / «ya está desactualizado» | RNF | Pide actualización inmediata, pero no tiene métrica; la parte funcional es RF-05. |
 | Caso 3.3 | La planilla está en una carpeta de red y la abren los cuatro liquidadores | Dato de contexto | Describe la situación actual, no pide nada al sistema nuevo. |
 | Caso 3.3 | Las fotos van por WhatsApp al celular personal del liquidador | Dato de contexto | Origina RF-02. |
@@ -51,4 +51,4 @@ Si al procesar los fragmentos aparece un conflicto de valores (ver
 "Detección de conflictos" en la skill), documentarlo acá aunque no
 afecte directamente un RF puntual.
 
--
+-si el nuevo monto de autorización se aplica a los siniestros ya abiertos. Decide Diego Almirón, 20/11/2026
